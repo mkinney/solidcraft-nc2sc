@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nc2sc",
+  "name": "nc2sc G-code Importer",
+  "kind": "plugin",
+  "version": "0.1.0",
+  "licence": "Apache-2.0",
+  "min_app_version": "0.67.0",
+  "summary": "Opens a 3-axis milling program (.nc, .tap, .ngc) as the part it cuts, with its toolpath. Programs with errors are shown too, with the line.",
+  "description": "docs/workshop.md",
+  "category": "importers",
+  "tags": ["g-code", "gcode", "cnc", "milling", "machining", "importer", "toolpath", "simulation", "3-axis", "nc-program"],
+  "permissions": [],
+  "files": [
+    { "asset": "nc2sc-0.1.0.zip", "role": "package" },
+    { "path": "docs/cover.png", "role": "image" },
+    { "path": "docs/images/01-program-as-part.png", "role": "image" },
+    { "path": "docs/images/02-toolpath-by-tool.png", "role": "image" },
+    { "path": "docs/images/03-fault-and-message.png", "role": "image" }
+  ]
+}
