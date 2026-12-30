@@ -6,5 +6,5 @@
 # publishes anything. CamCraftLabs' publish.py sets both commits for a release.
 repository = "mkinney/nc2sc"
 # All zeros until the first release: the workflow refuses them.
-commit = "5b8c802c05733c24f5318e73d7e0355e9c0d5d00"
-labs_commit = "491f1f049b3faea8ee8e71eb02522f8a8ad9c41a"
+commit = "005c7869b4167cad366ef349cba81b8e73b9486e"
+labs_commit = "08777394c9f8fc714796191274c0cec5ce40a619"
